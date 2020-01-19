@@ -1,4 +1,6 @@
 ## Table of Content
+[[Wiki Home|https://github.com/daystar-christian-centre/projects/wiki]]
+
 [[Introduction|DITT-S.O.P-Introduction]]
 
 [[Objectives|https://github.com/daystar-christian-centre/projects/wiki/DITT-S.O.P-Objectives,-Functions-and-Responsibilities]]
